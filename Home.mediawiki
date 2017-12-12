@@ -1,0 +1,8 @@
+Welcome to the WikiMe wiki!
+This is my personal wiki for general use.
+The purples for WikiMe is to provide a non-linear Internet-based searchable article library. Please use it as a TOOL, rather than a gadget.
+Here are some useful links for the basic use of WikiMe:
+
+[https://www.mediawiki.org/wiki/Help:Formatting/zh MediaWiki常用语法]
+[https://www.mediawiki.org/wiki/Help:Links MediaWiki链接语法]
+[[条目的撰写规范]]
