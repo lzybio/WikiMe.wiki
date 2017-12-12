@@ -8,8 +8,9 @@ Here are some useful links for the basic use of WikiMe:
 
 [https://www.mediawiki.org/wiki/Help:Formatting/zh MediaWiki常用语法]
 
-[https://www.mediawiki.org/wiki/Help:Links MediaWiki链接语法]
+[https://www.mediawiki.org/wiki/Help:Links/zh MediaWiki链接语法]
 
 [[条目的撰写规范]]
 
 [https://en.wikipedia.org/wiki/Wikipedia:What_is_an_article%3F ''What is an article?''-Wikipedia]
+
