@@ -14,3 +14,11 @@ Here are some useful links for the basic use of WikiMe:
 
 [https://en.wikipedia.org/wiki/Wikipedia:What_is_an_article%3F ''What is an article?''-Wikipedia]
 
+----
+
+Still, there are some demerits:
+
+* Pictures are not well supported, thus the articles are better to be text only.
+
+* Although MediaWiki format is supported, there seems to be no access to export all the wikis.
+
