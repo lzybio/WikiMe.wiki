@@ -20,5 +20,7 @@ Still, there are some demerits:
 
 * Pictures are not well supported, thus the articles are better to be text only.
 
+* The grammar for table is too complicated, thus it is abandoned.
+
 * Although MediaWiki format is supported, there seems to be no access to export all the wikis.
 
