@@ -12,7 +12,7 @@ Here are some useful links for the basic use of WikiMe:
 
 [https://www.mediawiki.org/wiki/Help:Images/zh MediaWiki图片链接]
 
-:[https://sm.ms 中国大陆能使用的免费图床]
+[https://sm.ms 中国大陆能使用的免费图床]
 
 [[条目的撰写规范]]
 
@@ -22,7 +22,7 @@ Here are some useful links for the basic use of WikiMe:
 
 Still, there are some demerits:
 
-* Pictures are not well supported, thus the articles are better to be text only.
+* <del>Pictures are not well supported, thus the articles are better to be text only.</del>
 
 * The grammar for table is too complicated, thus it is abandoned.
 
