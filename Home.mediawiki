@@ -12,7 +12,7 @@ Here are some useful links for the basic use of WikiMe:
 
 [https://www.mediawiki.org/wiki/Help:Images/zh MediaWiki图片链接]
 
-[[https://www.mediawiki.org/wiki/Help:Tables/zh MediaWiki表格设置]]
+[https://www.mediawiki.org/wiki/Help:Tables/zh MediaWiki表格设置]
 
 [https://sm.ms 中国大陆能使用的免费图床]
 
