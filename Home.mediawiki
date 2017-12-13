@@ -10,6 +10,10 @@ Here are some useful links for the basic use of WikiMe:
 
 [https://www.mediawiki.org/wiki/Help:Links/zh MediaWiki链接语法]
 
+[https://www.mediawiki.org/wiki/Help:Images/zh MediaWiki图片链接]
+
+:[https://sm.ms 中国大陆能使用的免费图床]
+
 [[条目的撰写规范]]
 
 [https://en.wikipedia.org/wiki/Wikipedia:What_is_an_article%3F ''What is an article?''-Wikipedia]
