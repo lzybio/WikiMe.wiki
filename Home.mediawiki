@@ -1,8 +1,6 @@
 Welcome to the WikiMe wiki!
 
-This is my personal wiki for general use.
-
-The purples for WikiMe is to provide a non-linear Internet-based searchable article library. Please use it as a TOOL, rather than a gadget.
+本Wiki的作用在于提供一个[[思维固定化工具]]，它是[[信息远近调用层次理论#主观世界|主观世界书架化的]]现行方案。
 
 Here are some useful links for the basic use of WikiMe:
 
