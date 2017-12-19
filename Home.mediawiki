@@ -16,15 +16,9 @@ Here are some useful links for the basic use of WikiMe:
 
 [[条目的撰写规范]]
 
-[https://en.wikipedia.org/wiki/Wikipedia:What_is_an_article%3F ''What is an article?''-Wikipedia]
 
-----
+==完结条目==
 
-Still, there are some demerits:
+[[文字输入]]
 
-* <del>Pictures are not well supported, thus the articles are better to be text only.</del>
-
-* <del>The grammar for table is too complicated, thus it is abandoned.</del>
-
-* Although MediaWiki format is supported, there seems to be no access to export all the wikis.
 
